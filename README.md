@@ -35,8 +35,8 @@ Flask is chosen for lightweight modularity; spaCy for production-grade NLP (85-9
 Installation & Setup
 1. Clone the Repo:
   
-   git clone https://github.com/yourusername/datacrypt.git
-   cd datacrypt
+   git clone https://github.com/sherwinesheba/DataCrypt-Automatic-Encryption-and-Decryption-Software-with-an-inbuilt-PII-Redactor.git
+   cd DataCrypt-Automatic-Encryption-and-Decryption-Software-with-an-inbuilt-PII-Redactor
    
 2. Install Dependencies:
    
