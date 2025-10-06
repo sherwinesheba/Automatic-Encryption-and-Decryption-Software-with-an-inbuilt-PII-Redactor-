@@ -2,7 +2,7 @@
 
 DataCrypt:  Automatic Encryption and Decryption Software with an inbuilt PII Redactor
 
-private repository: https://github.com/sherwinesheba/DataCrypt-Automatic-Encryption-and-Decryption-Software-with-an-inbuilt-PII-Redactor
+Private Repository (Source Code): https://github.com/sherwinesheba/DataCrypt-Automatic-Encryption-and-Decryption-Software-with-an-inbuilt-PII-Redactor
 
 Project Overview
 DataCrypt integrates encryption (manual/automatic modes) with AI-powered PII masking to secure sensitive documents. Users upload files via an interactive UI, process them securely, and download redacted/encrypted outputs. Key metrics from testing: 91-96% PII detection accuracy and <1s processing for small files.
